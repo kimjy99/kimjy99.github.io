@@ -31,9 +31,9 @@ classes: wide
 ## Method
 본 논문의 방법은 입력으로 소스 삼각형 메쉬 $\mathcal{M} = (\mathcal{V}, \mathcal{F})$와 텍스트 프롬프트 $\textbf{x}$를 받는다. $\textbf{x}$가 나타내는 스타일과 의미적으로 일치하는 deformation된 메쉬 $$\mathcal{M}^\ast = (\mathcal{V}^\ast, \mathcal{F})$$를 얻는 것이 목표이다.
 
-$\mathcal{M}$의 각 vertex별 unit normal 벡터를 최적화함으로써 이러한 deformation을 찾아낸다. $\vert \mathcal{V} \vert$개의 vertex로 구성된 메쉬의 경우, gradient descent를 통해 $\vert \mathcal{V} \vert \times 3$ 크기의 벡터를 직접 최적화한다. 이렇게 얻어진 vertex별 벡터 $$\hat{\mathcal{U}} = \{\hat{u}_k\}$$는 target normal 벡터로 간주된다. local step에서는 이 벡터들을 사용하여 각 vertex의 회전 행렬 $$\hat{\mathcal{R}} = \{\hat{R}_k \in \textrm{SO}(3)\}$$을 구하고, global step에서는 최종적으로 변형된 vertex 위치 $$\hat{\mathcal{V}}$$를 계산한다.
+$\mathcal{M}$의 각 vertex별 unit normal 벡터를 최적화함으로써 이러한 deformation을 찾아낸다. $\vert \mathcal{V} \vert$개의 vertex로 구성된 메쉬의 경우, gradient descent를 통해 $\vert \mathcal{V} \vert \times 3$ 크기의 벡터를 직접 최적화한다. 이렇게 얻어진 vertex별 벡터 $$\hat{\mathcal{U}} = \{\hat{u}_k\}$$는 target normal 벡터로 간주된다. Local step에서는 이 벡터들을 사용하여 각 vertex의 회전 행렬 $$\hat{\mathcal{R}} = \{\hat{R}_k \in \textrm{SO}(3)\}$$을 구하고, global step에서는 최종적으로 변형된 vertex 위치 $$\hat{\mathcal{V}}$$를 계산한다.
 
-이러한 local step과 global step으로 구성된 쌍을 **dARAP**이라 부른다. dARAP는 고전적인 ARAP 최적화 방식에서 수렴할 때까지 반복되는 여러 번의 local-global iteration에서 영감을 받았으나, 이를 단 한 번의 local step과 global step으로 압축하여 미분 가능한 모듈 형태로 구현한 것이다. 따라서 신경망 최적화나 딥러닝 파이프라인 내에서 활용이 가능하다.
+이러한 local step과 global step으로 구성된 쌍을 **dARAP**라 부른다. dARAP는 고전적인 ARAP 최적화 방식에서 수렴할 때까지 반복되는 여러 번의 local-global iteration에서 영감을 받았으나, 이를 단 한 번의 local step과 global step으로 압축하여 미분 가능한 모듈 형태로 구현한 것이다. 따라서 신경망 최적화나 딥러닝 파이프라인 내에서 활용이 가능하다.
 
 <center><img src='{{"/assets/img/geometry-in-style/geometry-in-style-fig3.webp" | relative_url}}' width="92%"></center>
 
