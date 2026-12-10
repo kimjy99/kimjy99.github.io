@@ -5,7 +5,7 @@ categories:
   - 논문리뷰
 tags:
   - ViT
-  - Text-To-Image
+  - Text-to-Image
   - Image-to-Image Translation
   - Computer Vision
   - Google

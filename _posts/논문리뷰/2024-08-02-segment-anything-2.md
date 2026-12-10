@@ -6,7 +6,7 @@ categories:
 tags:
   - Image Segmentation
   - Video Object Segmentation
-  - Visual Object Tracking
+  - Object Tracking
   - Computer Vision
   - Meta
   - ICLR

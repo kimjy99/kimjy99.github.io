@@ -5,7 +5,7 @@ categories:
   - 논문리뷰
 tags:
   - 3D Vision
-  - Surface Reconstruction
+  - 3D Reconstruction
   - NVIDIA
   - CVPR
 excerpt: "Neuralangelo 논문 리뷰 (CVPR 2023)"

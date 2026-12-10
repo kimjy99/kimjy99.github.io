@@ -5,7 +5,7 @@ categories:
   - 논문리뷰
 tags:
   - Diffusion
-  - Language Generation
+  - Text Generation
   - NLP
   - NeurIPS
 excerpt: "Diffusion-LM 논문 리뷰 (NeurIPS 2022)"

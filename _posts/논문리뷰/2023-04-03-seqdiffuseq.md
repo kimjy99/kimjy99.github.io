@@ -5,7 +5,7 @@ categories:
   - 논문리뷰
 tags:
   - Diffusion
-  - Language Generation
+  - Text Generation
   - NLP
 excerpt: "SeqDiffuSeq 논문 리뷰"
 use_math: true

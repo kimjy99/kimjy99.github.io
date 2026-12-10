@@ -5,7 +5,6 @@ categories:
   - 논문리뷰
 tags:
   - Diffusion
-  - Semantic Image Synthesis
   - Computer Vision
   - Microsoft
 excerpt: "Semantic Diffusion Model 논문 리뷰"

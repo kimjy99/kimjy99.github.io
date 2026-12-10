@@ -5,7 +5,7 @@ categories:
   - 논문리뷰
 tags:
   - Diffusion
-  - Image Recognition
+  - Image Classification
   - Computer Vision
   - ICLR
 excerpt: "Is synthetic data from generative models ready for image recognition? 논문 리뷰 (ICLR 2023)"

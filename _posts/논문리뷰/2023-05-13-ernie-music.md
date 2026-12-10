@@ -5,7 +5,7 @@ categories:
   - 논문리뷰
 tags:
   - Diffusion
-  - Text-to-Music
+  - Music Generation
   - Audio and Speech Processing
 excerpt: "ERNIE-Music 논문 리뷰 (AACL 2023)"
 use_math: true
